@@ -1,0 +1,17 @@
+name: workflow verview
+
+on:
+  workflow_dispatch:
+
+jobs:
+  a_simple_job:
+    name: my simple job name
+    runs-on: print("this is simple job")
+    steps:
+      - name: name of my step
+        id: stepid
+        run: echo "This is the first step from the first job"
+      - name: step with another shell
+        id: shellStep
+        shell: python
+        run: print("this step is using the python shell")
